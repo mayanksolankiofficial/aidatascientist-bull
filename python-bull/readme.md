@@ -1,0 +1,1 @@
+Refer code base segments to get startedfor AI?ML engineer, Python alone wont do anything can ca skip codebase 
